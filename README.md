@@ -194,8 +194,8 @@ streamlit run app.py
 **Aishwariya A**
 
 * GitHub: https://github.com/AishwariyaAI
-* Portfolio: *(Add your portfolio link here)*
-* LinkedIn: *(Add your LinkedIn profile here)*
+* Portfolio: https://ai-portfolio-puto.vercel.app/
+* LinkedIn: https://www.linkedin.com/in/aishwariyaa
 
 ---
 
